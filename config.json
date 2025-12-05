@@ -1,0 +1,17 @@
+{
+    "app_name": "SimpleBlog",   
+    "version": "1.0.0",   
+    "debug": true,   
+    "database": {
+        "type": "sqlite",   
+        "path": "blog.db"   
+    },
+    "auth": {
+        "token_expiry": 3600,   
+        "max_attempts": 5   
+    },
+    "posts": {
+        "per_page": 10,   
+        "max_length": 10000   
+    }
+}
